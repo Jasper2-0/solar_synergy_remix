@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="./favicon.png">
+<title>Synergy remix — Solar (Woest 2002)</title>
+<style>
+  /* THE PALETTE IS DERIVED FROM THE POSTER, not chosen. make-poster.mjs prints it for the
+     frame it writes; re-run it after changing the poster:
+       node productions/synergy-remix/work/tools/make-poster.mjs --part=3 --frac=0.5
+       palette   ground #271716   accent #4d1821   shadow #070305
+     The poster is the slierten burst, wine on near-black, so the type is LIGHT on a dark
+     scrim (energia's way round). --paper is the shadow; --ink the ground lifted to near
+     white; --dim the ground lifted halfway; --accent the accent lifted until it reads. */
+  :root {
+    --ink:    #f2e9e7;
+    --dim:    #a8908d;   /* ground #271716, lifted to read on the scrim */
+    --line:   #5a3a3e;
+    --accent: #e07c93;   /* accent #4d1821, lifted to read on the scrim */
+    --paper:  7, 3, 5;   /* shadow #070305, the scrim's core */
+  }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #screen { position: absolute; inset: 0; margin: auto; width: min(100vw, calc(100vh * 4 / 3)); height: min(100vh, calc(100vw * 3 / 4)); image-rendering: auto; }
+  /* the remaster: the show's band is the whole display, 16:10 to 16:9 (main.js --ar) */
+  html.wide #screen { width: min(100vw, calc(100vh * var(--ar, 16 / 9))); height: min(100vh, calc(100vw / var(--ar, 16 / 9))); }
+  /* THE POSTER IS A FILE, NOT A LIVE FRAME: before the click the page has nothing it may
+     render (the show boots on the intro's state; a frame drawn now would be the loading
+     screen, which the remaster does not show). It is a frame of THIS port's remaster
+     (work/tools/make-poster.mjs, part 3 at half way, 1600x1000). It covers the window
+     and hides the canvas under it until the show plays. A separate element rather than
+     a background-image, so the launcher can read naturalWidth and prove it arrived.
+     The original (?original) has no poster: its card sits over its own loading screen. */
+  #poster {
+    position: fixed; inset: 0; z-index: 1; width: 100vw; height: 100vh;
+    object-fit: cover; pointer-events: none; user-select: none; background: #000;
+    opacity: 1; transition: opacity .6s ease;
+  }
+  body.playing #poster { opacity: 0; }
+  html[data-version="original"] #poster { display: none; }
+  /* THE TITLE CARD. Centred on the burst; the scrim is an ellipse of the poster's own
+     shadow, opaque at its core so the type reads, falling to nothing at the edges so the
+     strands stay visible. */
+  #launch {
+    position: fixed; inset: 0; z-index: 2;
+    display: grid; place-content: center; justify-items: center;
+    gap: 2px; padding: 24px; text-align: center; color: var(--ink);
+    font: 16px/1.5 Georgia, "Times New Roman", serif;
+    -webkit-text-size-adjust: 100%;
+    background: radial-gradient(36% 42% at 50% 50%, rgba(var(--paper), .92) 0%,
+      rgba(var(--paper), .82) 55%, rgba(var(--paper), .38) 82%, rgba(var(--paper), 0) 100%);
+    transition: opacity .6s ease;
+  }
+  /* the original: its own loading screen is under the card, nearly hidden until start */
+  html[data-version="original"] #launch { background: rgba(var(--paper), .95); }
+  body.playing #launch { opacity: 0; pointer-events: none; }
+  body.ended   #launch { opacity: 1; pointer-events: auto; }
+  html.headless #launch, html.headless #poster { transition: none; }
+  /* The release's info file sets the title "Synergy (remix)"; remix on its own line (owner, 2026-12-07). */
+  #launch h1 { margin: 0; font-weight: 400; font-size: clamp(42px, 9vw, 96px); line-height: 1; letter-spacing: .02em; }
+  #launch h1 small { display: block; font-size: .42em; color: var(--dim); letter-spacing: .3em; margin-right: -.3em; margin-top: .25em; }
+  .by   { color: var(--accent); font-size: clamp(17px, 2.6vw, 22px); margin-top: 12px; letter-spacing: .3em; margin-right: -.3em; text-transform: lowercase; }
+  .what { color: var(--dim); margin-top: 14px; font-style: italic; }
+  .crew { color: var(--dim); margin-top: 2px; max-width: 52ch; text-wrap: balance; }
+  .crew b { color: var(--ink); font-weight: 400; }
+  .controls { display: flex; gap: 10px; align-items: center; margin-top: 24px; }
+  #start, #fullscreen {
+    padding: 9px 28px; cursor: pointer; background: transparent; color: var(--ink);
+    border: 1px solid var(--line); border-radius: 2px;
+    font: inherit; font-size: 14px; letter-spacing: .22em; text-transform: lowercase;
+    transition: border-color .2s ease, color .2s ease;
+  }
+  #fullscreen { padding: 9px 16px; color: var(--dim); }
+  #start:hover:not(:disabled), #fullscreen:hover { border-color: var(--accent); color: var(--accent); }
+  #start:disabled { opacity: .45; cursor: default; }
+  .keys { color: var(--dim); margin-top: 16px; font-size: 13px; }
+  .keys kbd { color: var(--ink); border: 1px solid var(--line); border-radius: 2px; padding: 0 5px; margin: 0 1px; font: inherit; font-size: 12px; }
+  .version, .src { margin-top: 10px; font-size: 13px; color: var(--dim); max-width: 60ch; }
+  .src { margin-top: 6px; }
+  .version a, .src a { color: var(--dim); text-decoration: none; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .version a:hover, .src a:hover { color: var(--accent); }
+  /* main.js sets html[data-version] before the first paint: the card offers the OTHER one. */
+  html:not([data-version]) .version, html[data-version="remaster"] .version .is-original,
+  html[data-version="original"] .version .is-remaster { display: none; }
+  /* the debug overlay: ` (backquote) toggles it, ?debug starts with it shown (main.js) */
+  #stats { display: none; position: fixed; left: 8px; top: 8px; z-index: 4; padding: 6px 8px; color: #9fd0ff; background: rgba(0, 0, 0, .6);
+    font: 12px/1.45 ui-monospace, Menlo, monospace; white-space: pre; pointer-events: none; }
+  body.debug #stats { display: block; }
+  #status { position: fixed; z-index: 3; left: 1em; bottom: .8em; color: #777; font: 12px/1.4 system-ui, sans-serif; }
+  body.playing #status:not(.error) { display: none; }
+  #status.error { color: #e66; }
+</style>
+</head>
+<body>
+<canvas id="screen" width="800" height="600"></canvas>
+<img id="poster" src="./poster.jpg" alt="">
+<div id="launch">
+  <h1>Synergy<small>remix</small></h1>
+  <div class="by">solar</div>
+  <!-- The release's infofile.txt gives the credits and calls it a remix of Synergy,
+       released under the Nosferatu label at Mekka & Symposium 2001. -->
+  <div class="what">a remix of Synergy (Mekka &amp; Symposium 2001) &middot; Woest 2002</div>
+  <div class="crew"><b>Crash</b>, <b>Ravity</b> code &middot; <b>Coat</b> textures &middot; <b>No-XS</b> music</div>
+  <div class="controls">
+    <button id="start" type="button" disabled>loading&hellip;</button>
+    <button id="fullscreen" type="button">fullscreen</button>
+  </div>
+  <div class="keys"><kbd>enter</kbd> start &middot; <kbd>f</kbd> fullscreen &middot; <kbd>`</kbd> stats</div>
+  <div class="version">
+    <span class="is-remaster">remastered: native resolution, 16:10 and 16:9, 1024 textures, denser meshes &middot;
+      <a href="?original">play the original 800&times;600</a></span>
+    <span class="is-original">the original, as it ran in 2002 &middot;
+      <a href="./">play the remaster</a></span>
+  </div>
+  <div class="src">
+    <a href="https://github.com/Jasper2-0/demoscene-restoration">source and restoration notes</a>
+  </div>
+</div>
+<div id="status"></div>
+<div id="stats"></div>
+<script type="module" src="web/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,849 @@
+{
+ "_comment": "Written by work/tools/bake-glyphs.mjs. Do not edit.",
+ "scale": 4,
+ "width": 1024,
+ "count": 24,
+ "file": "glyphs-1024.bin.gz",
+ "sha256": "0633f39316ae2abd0e98706fd176fab607c45a2cdba3cc0fbf7d4831a90bd454",
+ "fonts": [
+  {
+   "file": "Impact.ttf",
+   "upem": 2048,
+   "winAscent": 2066,
+   "winDescent": 432,
+   "sha256": "57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be"
+  },
+  {
+   "file": "Arial.ttf",
+   "upem": 2048,
+   "winAscent": 1854,
+   "winDescent": 434,
+   "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+  },
+  {
+   "file": "Georgia Italic.ttf",
+   "upem": 2048,
+   "winAscent": 1878,
+   "winDescent": 449,
+   "sha256": "7758840cacb7382db65aa038e9fd1194d077ba9b55fe748f9cfb196d2773ac4e"
+  },
+  {
+   "file": "Verdana.ttf",
+   "upem": 2048,
+   "winAscent": 2059,
+   "winDescent": 430,
+   "sha256": "0da8c12f3e15d95585434d2cf294b3113a3e3fc84bf9ba9d64f2ef834ef4bd98"
+  },
+  {
+   "file": "Microsoft Sans Serif.ttf",
+   "upem": 2048,
+   "winAscent": 1888,
+   "winDescent": 430,
+   "sha256": "681fd20f201435edc09fac432cd5409722ca8fd10970dc3dc9be1b2de4b0ef43"
+  },
+  {
+   "file": "Georgia Bold Italic.ttf",
+   "upem": 2048,
+   "winAscent": 1878,
+   "winDescent": 449,
+   "sha256": "a2036878f47d0da1765869a8747cfb0079b6125776675bad352468b59ca4493d"
+  },
+  {
+   "file": "Times New Roman Italic.ttf",
+   "upem": 2048,
+   "winAscent": 1825,
+   "winDescent": 443,
+   "sha256": "7bb99c3a67697fbce15ab66d806d9a2151432ce1dab2eaba4156e1251da486c0"
+  },
+  {
+   "file": "Arial Italic.ttf",
+   "upem": 2048,
+   "winAscent": 1854,
+   "winDescent": 434,
+   "sha256": "ce1d2f1ab89db45f9796100eee960f5702a40e84c225c2b48c3ec3e81d153f98"
+  },
+  {
+   "file": "Tahoma.ttf",
+   "upem": 2048,
+   "winAscent": 2049,
+   "winDescent": 423,
+   "sha256": "359413e76969fc8a03e0acf91b355a98bb13c42472614e54bff5c8e4f4817fbb"
+  }
+ ],
+ "texts": [
+  {
+   "n": 0,
+   "text": "Loading...",
+   "face": "Impact",
+   "file": "Impact.ttf",
+   "synth": "",
+   "ppem1x": 65,
+   "exact1x": 65.588,
+   "advances": [
+    100,
+    132,
+    132,
+    136,
+    72,
+    136,
+    136,
+    48,
+    48,
+    48
+   ],
+   "fit": {
+    "ox": -8,
+    "oy": 3,
+    "chars": [
+     6,
+     3,
+     3,
+     -2,
+     -4,
+     -5,
+     -6,
+     -6,
+     -6,
+     -6
+    ],
+    "unfittedMad": 10.019
+   },
+   "mad": 1.93,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.9304170608520508
+   },
+   "recordedInk": 28.343
+  },
+  {
+   "n": 1,
+   "text": "TBL",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    172,
+    188,
+    156
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -2,
+    "chars": [
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 0.754
+   },
+   "mad": 0.42,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.4196748733520508
+   },
+   "recordedInk": 8.306
+  },
+  {
+   "n": 2,
+   "text": "T3F",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    172,
+    156,
+    172
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -1,
+    "chars": [
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 0.763
+   },
+   "mad": 0.568,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.5680952072143555
+   },
+   "recordedInk": 7.596
+  },
+  {
+   "n": 3,
+   "text": "Haujobb",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 69,
+   "exact1x": 69.818,
+   "advances": [
+    200,
+    152,
+    152,
+    60,
+    152,
+    152,
+    152
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -3,
+    "chars": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 2.418
+   },
+   "mad": 1.9,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.8998022079467773
+   },
+   "recordedInk": 17.966
+  },
+  {
+   "n": 4,
+   "text": "Rash",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    204,
+    156,
+    144,
+    156
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -2,
+    "chars": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.417
+   },
+   "mad": 1.15,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.1501445770263672
+   },
+   "recordedInk": 12.091
+  },
+  {
+   "n": 5,
+   "text": "3State",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    156,
+    188,
+    80,
+    156,
+    80,
+    156
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -1,
+    "chars": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.732
+   },
+   "mad": 1.528,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.5276851654052734
+   },
+   "recordedInk": 15.208
+  },
+  {
+   "n": 6,
+   "text": "Addict",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    188,
+    156,
+    156,
+    64,
+    144,
+    80
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -2,
+    "chars": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.485
+   },
+   "mad": 1.279,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.2792949676513672
+   },
+   "recordedInk": 13.966
+  },
+  {
+   "n": 7,
+   "text": "Inque",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    80,
+    156,
+    156,
+    156,
+    156
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -2,
+    "chars": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.246
+   },
+   "mad": 1.081,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.0814218521118164
+   },
+   "recordedInk": 11.789
+  },
+  {
+   "n": 8,
+   "text": "Aardbei",
+   "face": "Arial",
+   "file": "Arial.ttf",
+   "synth": "",
+   "ppem1x": 71,
+   "exact1x": 71.608,
+   "advances": [
+    188,
+    156,
+    96,
+    156,
+    156,
+    156,
+    64
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -2,
+    "chars": [
+     0,
+     0,
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 2.058
+   },
+   "mad": 1.635,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.6346569061279297
+   },
+   "recordedInk": 17.251
+  },
+  {
+   "n": 9,
+   "text": "S",
+   "face": "Georgia",
+   "file": "Georgia Italic.ttf",
+   "synth": "",
+   "ppem1x": 65,
+   "exact1x": 65.128,
+   "advances": [
+    144
+   ],
+   "fit": {
+    "ox": -1,
+    "oy": -4,
+    "chars": [
+     0
+    ],
+    "unfittedMad": 0.722
+   },
+   "mad": 0.34,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.34000110626220703
+   },
+   "recordedInk": 2.382
+  },
+  {
+   "n": 10,
+   "text": "y",
+   "face": "Courier",
+   "raster": "the recorded mask, each texel 4x4",
+   "mad": 0,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0
+   },
+   "recordedInk": 1.751
+  },
+  {
+   "n": 11,
+   "text": "n",
+   "face": "Verdana",
+   "file": "Verdana.ttf",
+   "synth": "",
+   "ppem1x": 52,
+   "exact1x": 52.661,
+   "advances": [
+    132
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -1,
+    "chars": [
+     0
+    ],
+    "unfittedMad": 0.153
+   },
+   "mad": 0.125,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.12458610534667969
+   },
+   "recordedInk": 1.344
+  },
+  {
+   "n": 12,
+   "text": "e",
+   "face": "Microsoft Sans Serif",
+   "file": "Microsoft Sans Serif.ttf",
+   "synth": "bold italic",
+   "ppem1x": 57,
+   "exact1x": 56.545,
+   "advances": [
+    128
+   ],
+   "fit": {
+    "ox": 8,
+    "oy": -1,
+    "chars": [
+     6
+    ],
+    "unfittedMad": 1.903
+   },
+   "mad": 1.161,
+   "best": {
+    "dx": -1,
+    "dy": 1,
+    "mad": 1.0351333618164062
+   },
+   "recordedInk": 2.541
+  },
+  {
+   "n": 13,
+   "text": "r",
+   "face": "Georgia",
+   "file": "Georgia Bold Italic.ttf",
+   "synth": "",
+   "ppem1x": 56,
+   "exact1x": 56.327,
+   "advances": [
+    120
+   ],
+   "fit": {
+    "ox": -1,
+    "oy": 1,
+    "chars": [
+     0
+    ],
+    "unfittedMad": 0.124
+   },
+   "mad": 0.097,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.0971841812133789
+   },
+   "recordedInk": 1.466
+  },
+  {
+   "n": 14,
+   "text": "g",
+   "face": "Times New Roman",
+   "file": "Times New Roman Italic.ttf",
+   "synth": "",
+   "ppem1x": 57,
+   "exact1x": 57.792,
+   "advances": [
+    116
+   ],
+   "fit": {
+    "ox": -1,
+    "oy": -3,
+    "chars": [
+     0
+    ],
+    "unfittedMad": 0.516
+   },
+   "mad": 0.171,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.17108821868896484
+   },
+   "recordedInk": 1.389
+  },
+  {
+   "n": 15,
+   "text": "y",
+   "face": "Arial",
+   "file": "Arial Italic.ttf",
+   "synth": "",
+   "ppem1x": 57,
+   "exact1x": 57.287,
+   "advances": [
+    116
+   ],
+   "fit": {
+    "ox": -1,
+    "oy": -3,
+    "chars": [
+     0
+    ],
+    "unfittedMad": 0.323
+   },
+   "mad": 0.164,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.16395092010498047
+   },
+   "recordedInk": 1.434
+  },
+  {
+   "n": 16,
+   "text": "CODE",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 94,
+   "exact1x": 93.618,
+   "advances": [
+    224,
+    268,
+    256,
+    212
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": 1,
+    "chars": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.375
+   },
+   "mad": 1.311,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.3112802505493164
+   },
+   "recordedInk": 23.199
+  },
+  {
+   "n": 17,
+   "text": "Crash",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 94,
+   "exact1x": 93.618,
+   "advances": [
+    224,
+    136,
+    196,
+    168,
+    208
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": 0,
+    "chars": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.289
+   },
+   "mad": 1.289,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.2889432907104492
+   },
+   "recordedInk": 20.607
+  },
+  {
+   "n": 18,
+   "text": "CODE",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 94,
+   "exact1x": 93.618,
+   "advances": [
+    224,
+    268,
+    256,
+    212
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": 1,
+    "chars": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 1.375
+   },
+   "mad": 1.311,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.3112802505493164
+   },
+   "recordedInk": 23.199
+  },
+  {
+   "n": 19,
+   "text": "Ravity",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 94,
+   "exact1x": 93.618,
+   "advances": [
+    232,
+    196,
+    188,
+    84,
+    124,
+    188
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": 0,
+    "chars": [
+     0,
+     0,
+     0,
+     -1,
+     1,
+     0
+    ],
+    "unfittedMad": 1.276
+   },
+   "mad": 1.271,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 1.2706737518310547
+   },
+   "recordedInk": 23.84
+  },
+  {
+   "n": 20,
+   "text": "GFX",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 94,
+   "exact1x": 93.618,
+   "advances": [
+    252,
+    196,
+    220
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": 1,
+    "chars": [
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 0.847
+   },
+   "mad": 0.81,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.8095617294311523
+   },
+   "recordedInk": 15.768
+  },
+  {
+   "n": 21,
+   "text": "Coat",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 96.932,
+   "exact1x": 96.932,
+   "advances": [
+    232,
+    212,
+    204,
+    128
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -1,
+    "chars": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "unfittedMad": 0.924
+   },
+   "mad": 0.879,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.8794746398925781
+   },
+   "recordedInk": 18.34
+  },
+  {
+   "n": 22,
+   "text": "MUSIC",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 85.333,
+   "exact1x": 85.333,
+   "advances": [
+    264,
+    224,
+    192,
+    128,
+    204
+   ],
+   "fit": {
+    "ox": -1,
+    "oy": -1,
+    "chars": [
+     1,
+     1,
+     1,
+     -4,
+     -3
+    ],
+    "unfittedMad": 2.33
+   },
+   "mad": 0.994,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.9936933517456055
+   },
+   "recordedInk": 22.114
+  },
+  {
+   "n": 23,
+   "text": "No-XS",
+   "face": "Tahoma",
+   "file": "Tahoma.ttf",
+   "synth": "",
+   "ppem1x": 89,
+   "exact1x": 89.476,
+   "advances": [
+    236,
+    192,
+    128,
+    208,
+    200
+   ],
+   "fit": {
+    "ox": 0,
+    "oy": -1,
+    "chars": [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "unfittedMad": 1.066
+   },
+   "mad": 0.965,
+   "best": {
+    "dx": 0,
+    "dy": 0,
+    "mad": 0.9649868011474609
+   },
+   "recordedInk": 20.5
+  }
+ ]
+}

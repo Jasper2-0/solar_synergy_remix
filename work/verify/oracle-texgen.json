@@ -1,0 +1,5885 @@
+{
+ "_comment": "Written by work/tools/extract-texgen-oracle.mjs from a synrhook recording. Do not edit.",
+ "recorder": {
+  "source": "work/oracle/synrhook/synrhook.c",
+  "sha256": "3d7c03ca99386c88ed7fc891c9c20c846ffe27329ccaf7e3f51bc52f6a36fbad"
+ },
+ "fonts": [
+  {
+   "height": 80,
+   "weight": 200,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Impact",
+   "got": "Impact"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 78,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 80,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 74,
+   "weight": 100,
+   "italic": 1,
+   "underline": 0,
+   "quality": 4,
+   "face": "Georgia",
+   "got": "Georgia"
+  },
+  {
+   "height": 73,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Courier",
+   "got": "Courier"
+  },
+  {
+   "height": 64,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Verdana",
+   "got": "Verdana"
+  },
+  {
+   "height": 64,
+   "weight": 700,
+   "italic": 1,
+   "underline": 0,
+   "quality": 4,
+   "face": "Microsoft Sans Serif",
+   "got": "Microsoft Sans Serif"
+  },
+  {
+   "height": 64,
+   "weight": 700,
+   "italic": 1,
+   "underline": 0,
+   "quality": 4,
+   "face": "Georgia",
+   "got": "Georgia"
+  },
+  {
+   "height": 64,
+   "weight": 400,
+   "italic": 1,
+   "underline": 0,
+   "quality": 4,
+   "face": "Times New Roman",
+   "got": "Times New Roman"
+  },
+  {
+   "height": 64,
+   "weight": 400,
+   "italic": 1,
+   "underline": 0,
+   "quality": 4,
+   "face": "Arial",
+   "got": "Arial"
+  },
+  {
+   "height": 113,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 113,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 113,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 113,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 113,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 117,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 103,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  },
+  {
+   "height": 108,
+   "weight": 400,
+   "italic": 0,
+   "underline": 0,
+   "quality": 4,
+   "face": "Tahoma",
+   "got": "Tahoma"
+  }
+ ],
+ "tables": "c90=bb3239d3 c94=dc2722c2 c9c=36500950 c8c=119348da",
+ "glyphs": {
+  "file": "oracle-texgen-glyphs.bin.gz",
+  "count": 24,
+  "bytesEach": 65536,
+  "texts": [
+   {
+    "n": 0,
+    "x": 5,
+    "y": 5,
+    "text": "Loading...",
+    "fnv": "d0445115"
+   },
+   {
+    "n": 1,
+    "x": 65,
+    "y": 30,
+    "text": "TBL",
+    "fnv": "c8ef610d"
+   },
+   {
+    "n": 2,
+    "x": 70,
+    "y": 151,
+    "text": "T3F",
+    "fnv": "fbfec71e"
+   },
+   {
+    "n": 3,
+    "x": 0,
+    "y": 21,
+    "text": "Haujobb",
+    "fnv": "c6b378a7"
+   },
+   {
+    "n": 4,
+    "x": 38,
+    "y": 137,
+    "text": "Rash",
+    "fnv": "9b323926"
+   },
+   {
+    "n": 5,
+    "x": 24,
+    "y": 11,
+    "text": "3State",
+    "fnv": "72d87084"
+   },
+   {
+    "n": 6,
+    "x": 23,
+    "y": 151,
+    "text": "Addict",
+    "fnv": "308313a3"
+   },
+   {
+    "n": 7,
+    "x": 44,
+    "y": 151,
+    "text": "Inque",
+    "fnv": "d547b208"
+   },
+   {
+    "n": 8,
+    "x": 7,
+    "y": 26,
+    "text": "Aardbei",
+    "fnv": "9bb43fad"
+   },
+   {
+    "n": 9,
+    "x": 9,
+    "y": 94,
+    "text": "S",
+    "fnv": "3113602c"
+   },
+   {
+    "n": 10,
+    "x": 44,
+    "y": 99,
+    "text": "y",
+    "fnv": "11f10a6b"
+   },
+   {
+    "n": 11,
+    "x": 85,
+    "y": 99,
+    "text": "n",
+    "fnv": "5b3e221e"
+   },
+   {
+    "n": 12,
+    "x": 114,
+    "y": 99,
+    "text": "e",
+    "fnv": "245703eb"
+   },
+   {
+    "n": 13,
+    "x": 151,
+    "y": 99,
+    "text": "r",
+    "fnv": "07fc9a06"
+   },
+   {
+    "n": 14,
+    "x": 179,
+    "y": 99,
+    "text": "g",
+    "fnv": "f35b79f6"
+   },
+   {
+    "n": 15,
+    "x": 209,
+    "y": 101,
+    "text": "y",
+    "fnv": "5b491977"
+   },
+   {
+    "n": 16,
+    "x": 0,
+    "y": 0,
+    "text": "CODE",
+    "fnv": "edc059b6"
+   },
+   {
+    "n": 17,
+    "x": 11,
+    "y": 121,
+    "text": "Crash",
+    "fnv": "535fe0ac"
+   },
+   {
+    "n": 18,
+    "x": 0,
+    "y": 0,
+    "text": "CODE",
+    "fnv": "edc059b6"
+   },
+   {
+    "n": 19,
+    "x": 0,
+    "y": 117,
+    "text": "Ravity",
+    "fnv": "807624ab"
+   },
+   {
+    "n": 20,
+    "x": 32,
+    "y": 6,
+    "text": "GFX",
+    "fnv": "39242cf7"
+   },
+   {
+    "n": 21,
+    "x": 24,
+    "y": 118,
+    "text": "Coat",
+    "fnv": "82ffc9a7"
+   },
+   {
+    "n": 22,
+    "x": 0,
+    "y": 5,
+    "text": "MUSIC",
+    "fnv": "65c62c34"
+   },
+   {
+    "n": 23,
+    "x": 6,
+    "y": 118,
+    "text": "No-XS",
+    "fnv": "b1ef4611"
+   }
+  ]
+ },
+ "uploads": [
+  {
+   "n": 0,
+   "id": 18,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "e8a4815f"
+  },
+  {
+   "n": 1,
+   "id": 0,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "b9fbabc0"
+  },
+  {
+   "n": 2,
+   "id": 1,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "76a0be45"
+  },
+  {
+   "n": 3,
+   "id": 2,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "77f170bd"
+  },
+  {
+   "n": 4,
+   "id": 3,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "55e1b0cc"
+  },
+  {
+   "n": 5,
+   "id": 4,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "b129b85d"
+  },
+  {
+   "n": 6,
+   "id": 13,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "d80ab6ae"
+  },
+  {
+   "n": 7,
+   "id": 14,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "f9ba2a06"
+  },
+  {
+   "n": 8,
+   "id": 15,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "6862ba7a"
+  },
+  {
+   "n": 9,
+   "id": 16,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "036d14a6"
+  },
+  {
+   "n": 10,
+   "id": 10,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "ea5d42ca"
+  },
+  {
+   "n": 11,
+   "id": 12,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "55e99d7f"
+  },
+  {
+   "n": 12,
+   "id": 17,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "306fca25"
+  },
+  {
+   "n": 13,
+   "id": 19,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "3bd3821d"
+  },
+  {
+   "n": 14,
+   "id": 20,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "3bc7e9b0"
+  },
+  {
+   "n": 15,
+   "id": 21,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "af57aa19"
+  },
+  {
+   "n": 16,
+   "id": 22,
+   "w": 256,
+   "h": 256,
+   "flag": 0,
+   "fnv": "0c06835e"
+  },
+  {
+   "n": 17,
+   "id": 11,
+   "w": 32,
+   "h": 32,
+   "flag": 0,
+   "fnv": "f0e40ce5"
+  }
+ ],
+ "records": [
+  {
+   "script": 0,
+   "rec": 0,
+   "bytes": [
+    4,
+    0,
+    34,
+    101,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "e67822a6",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 0,
+   "rec": 1,
+   "bytes": [
+    70,
+    0,
+    1,
+    0,
+    0,
+    156,
+    90,
+    61,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 0,
+   "rec": 2,
+   "bytes": [
+    1,
+    2,
+    4,
+    0,
+    31,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 0,
+   "rec": 3,
+   "bytes": [
+    75,
+    0,
+    2,
+    8,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0cbd65db",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 0,
+   "rec": 4,
+   "bytes": [
+    129,
+    0,
+    0,
+    2,
+    29,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 0,
+   "rec": 5,
+   "bytes": [
+    1,
+    1,
+    4,
+    0,
+    41,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 41
+  },
+  {
+   "script": 0,
+   "rec": 6,
+   "bytes": [
+    75,
+    0,
+    2,
+    6,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 41
+  },
+  {
+   "script": 0,
+   "rec": 7,
+   "bytes": [
+    4,
+    4,
+    54,
+    101,
+    43,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "dc0f3ef0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 8,
+   "bytes": [
+    129,
+    4,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "99030be3",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "99030be3",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 9,
+   "bytes": [
+    129,
+    4,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 10,
+   "bytes": [
+    75,
+    0,
+    1,
+    0,
+    59,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 11,
+   "bytes": [
+    102,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "d64a8ef4",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 12,
+   "bytes": [
+    101,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "4cde47f0",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 13,
+   "bytes": [
+    96,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "e3fb24d3",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 14,
+   "bytes": [
+    98,
+    3,
+    0,
+    157,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "a12f3672",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 15,
+   "bytes": [
+    35,
+    3,
+    1,
+    1,
+    27,
+    89,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "ebecf674",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ebecf674",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 16,
+   "bytes": [
+    96,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ebecf674",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 17,
+   "bytes": [
+    34,
+    0,
+    27,
+    89,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ff27889c",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 18,
+   "bytes": [
+    69,
+    0,
+    167,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 19,
+   "bytes": [
+    66,
+    3,
+    1,
+    26,
+    43,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 20,
+   "bytes": [
+    102,
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "bea8bf5d",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 21,
+   "bytes": [
+    100,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "898c06c3",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 22,
+   "bytes": [
+    96,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "87004a58",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 23,
+   "bytes": [
+    100,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b7ece715",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 24,
+   "bytes": [
+    96,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "c5c299f0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 25,
+   "bytes": [
+    96,
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "131ec545",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 26,
+   "bytes": [
+    35,
+    5,
+    1,
+    1,
+    27,
+    39,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 0,
+   "rec": 27,
+   "bytes": [
+    102,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "b9fbabc0",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 1,
+   "rec": 0,
+   "bytes": [
+    4,
+    2,
+    41,
+    123,
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "5d9766df",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 1,
+   "bytes": [
+    70,
+    2,
+    1,
+    0,
+    0,
+    112,
+    90,
+    152,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "86128276",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 2,
+   "bytes": [
+    75,
+    2,
+    2,
+    6,
+    55,
+    2,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "869a92a5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 3,
+   "bytes": [
+    129,
+    2,
+    2,
+    2,
+    25,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c2c7c0d8",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 4,
+   "bytes": [
+    102,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c2c7c0d8",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 5,
+   "bytes": [
+    101,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "2ec77303",
+    "f5ec9dc5",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c2c7c0d8",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 6,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "5b883b9c",
+    "f5ec9dc5",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c2c7c0d8",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 7,
+   "bytes": [
+    1,
+    1,
+    4,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "5b883b9c",
+    "eb04d997",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c2c7c0d8",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 8,
+   "bytes": [
+    129,
+    0,
+    1,
+    0,
+    40,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1a58b498",
+    "eb04d997",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "1a58b498",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 9,
+   "bytes": [
+    96,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "db9304a9",
+    "eb04d997",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "1a58b498",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 10,
+   "bytes": [
+    75,
+    0,
+    2,
+    10,
+    18,
+    2,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "6cb89483",
+    "eb04d997",
+    "c2c7c0d8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "1a58b498",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 11,
+   "bytes": [
+    102,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "6cb89483",
+    "eb04d997",
+    "c2c7c0d8",
+    "6cb89483",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "1a58b498",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 12,
+   "bytes": [
+    67,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "6cb89483",
+    "eb04d997",
+    "c2c7c0d8",
+    "4a4ba563",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "4a4ba563",
+   "seed": 14
+  },
+  {
+   "script": 1,
+   "rec": 13,
+   "bytes": [
+    75,
+    0,
+    1,
+    226,
+    41,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "76a0be45",
+    "eb04d997",
+    "c2c7c0d8",
+    "4a4ba563",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "4a4ba563",
+   "seed": 14
+  },
+  {
+   "script": 2,
+   "rec": 0,
+   "bytes": [
+    4,
+    0,
+    34,
+    101,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "e67822a6",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 2,
+   "rec": 1,
+   "bytes": [
+    70,
+    0,
+    1,
+    0,
+    0,
+    156,
+    90,
+    61,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 2,
+   "rec": 2,
+   "bytes": [
+    1,
+    2,
+    4,
+    0,
+    31,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 2,
+   "rec": 3,
+   "bytes": [
+    75,
+    0,
+    2,
+    8,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0cbd65db",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 2,
+   "rec": 4,
+   "bytes": [
+    129,
+    0,
+    0,
+    2,
+    29,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 2,
+   "rec": 5,
+   "bytes": [
+    66,
+    0,
+    0,
+    130,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "a31e8dd0",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 2,
+   "rec": 6,
+   "bytes": [
+    75,
+    0,
+    2,
+    0,
+    17,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 2,
+   "rec": 7,
+   "bytes": [
+    2,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "51e3c87c",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 8,
+   "bytes": [
+    4,
+    3,
+    255,
+    45,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "51e3c87c",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 9,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "40752316",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "40752316",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 10,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "d032e4a9",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "d032e4a9",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 11,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "23707ec4",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "23707ec4",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 12,
+   "bytes": [
+    128,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 13,
+   "bytes": [
+    100,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "c72a8825",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 14,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "fce66d89",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 15,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ea948555",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 16,
+   "bytes": [
+    75,
+    0,
+    3,
+    4,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 17,
+   "bytes": [
+    102,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "55e1b0cc",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 18,
+   "bytes": [
+    34,
+    1,
+    135,
+    74,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "ccf38424",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ccf38424",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 19,
+   "bytes": [
+    98,
+    1,
+    0,
+    129,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "c3cf30a2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ccf38424",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 20,
+   "bytes": [
+    35,
+    1,
+    2,
+    2,
+    135,
+    74,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "e44b0981",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "e44b0981",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 21,
+   "bytes": [
+    35,
+    1,
+    2,
+    2,
+    135,
+    74,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "8ccc3075",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "8ccc3075",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 22,
+   "bytes": [
+    66,
+    1,
+    1,
+    60,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "f824be8b",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "8ccc3075",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 23,
+   "bytes": [
+    66,
+    1,
+    1,
+    60,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "822db8f2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "8ccc3075",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 24,
+   "bytes": [
+    4,
+    6,
+    58,
+    99,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "822db8f2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "98b0876e",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "8ccc3075",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 25,
+   "bytes": [
+    129,
+    6,
+    6,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "822db8f2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "c7c798b5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "c7c798b5",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 26,
+   "bytes": [
+    129,
+    6,
+    6,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "822db8f2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "2e242625",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2e242625",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 27,
+   "bytes": [
+    129,
+    6,
+    6,
+    0,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "822db8f2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 28,
+   "bytes": [
+    100,
+    1,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "d89f90d1",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 29,
+   "bytes": [
+    96,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "1925b931",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 30,
+   "bytes": [
+    96,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "79c6513b",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 31,
+   "bytes": [
+    75,
+    1,
+    2,
+    1,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "a0445026",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 32,
+   "bytes": [
+    75,
+    1,
+    2,
+    1,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "77f170bd",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 2,
+   "rec": 33,
+   "bytes": [
+    102,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "77f170bd",
+    "77f170bd",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "7c5102fb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7c5102fb",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 0,
+   "bytes": [
+    4,
+    0,
+    34,
+    101,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "e67822a6",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 3,
+   "rec": 1,
+   "bytes": [
+    70,
+    0,
+    1,
+    0,
+    0,
+    156,
+    90,
+    61,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 3,
+   "rec": 2,
+   "bytes": [
+    1,
+    2,
+    4,
+    0,
+    31,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 3,
+   "rec": 3,
+   "bytes": [
+    75,
+    0,
+    2,
+    8,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0cbd65db",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 3,
+   "rec": 4,
+   "bytes": [
+    129,
+    0,
+    0,
+    2,
+    29,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 3,
+   "rec": 5,
+   "bytes": [
+    66,
+    0,
+    0,
+    130,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "a31e8dd0",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 3,
+   "rec": 6,
+   "bytes": [
+    75,
+    0,
+    2,
+    0,
+    17,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 3,
+   "rec": 7,
+   "bytes": [
+    2,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "51e3c87c",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 8,
+   "bytes": [
+    4,
+    3,
+    255,
+    45,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "51e3c87c",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 9,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "40752316",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "40752316",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 10,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "d032e4a9",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "d032e4a9",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 11,
+   "bytes": [
+    129,
+    4,
+    3,
+    0,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "23707ec4",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "23707ec4",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 12,
+   "bytes": [
+    128,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d88261d7",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 13,
+   "bytes": [
+    100,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "c72a8825",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 14,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "fce66d89",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 15,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ea948555",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 16,
+   "bytes": [
+    75,
+    0,
+    3,
+    4,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 17,
+   "bytes": [
+    102,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "55e1b0cc",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b5420bfa",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 18,
+   "bytes": [
+    34,
+    1,
+    135,
+    74,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "ccf38424",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ccf38424",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 19,
+   "bytes": [
+    98,
+    1,
+    0,
+    129,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "c3cf30a2",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ccf38424",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 20,
+   "bytes": [
+    35,
+    1,
+    2,
+    2,
+    135,
+    74,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "e44b0981",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "e44b0981",
+   "seed": 16
+  },
+  {
+   "script": 3,
+   "rec": 21,
+   "bytes": [
+    35,
+    1,
+    2,
+    2,
+    135,
+    74,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e1b0cc",
+    "8ccc3075",
+    "a13d71f2",
+    "f4fde582",
+    "b5420bfa",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "8ccc3075",
+   "seed": 16
+  },
+  {
+   "script": 4,
+   "rec": 0,
+   "bytes": [
+    4,
+    0,
+    181,
+    39,
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "727eea17",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 1,
+   "bytes": [
+    70,
+    0,
+    1,
+    0,
+    0,
+    88,
+    54,
+    50,
+    0
+   ],
+   "layers": [
+    "01f70472",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 2,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "8a48e687",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 3,
+   "bytes": [
+    102,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "8a48e687",
+    "8a48e687",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 4,
+   "bytes": [
+    101,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "8a48e687",
+    "ccd1ec61",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 5,
+   "bytes": [
+    96,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "8a48e687",
+    "d8b026e2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 6,
+   "bytes": [
+    129,
+    0,
+    0,
+    2,
+    18,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0f7a7847",
+    "d8b026e2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "0f7a7847",
+   "seed": 14
+  },
+  {
+   "script": 4,
+   "rec": 7,
+   "bytes": [
+    1,
+    2,
+    4,
+    0,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0f7a7847",
+    "d8b026e2",
+    "d6dc469f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "0f7a7847",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 8,
+   "bytes": [
+    75,
+    0,
+    2,
+    112,
+    131,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "afaffb7e",
+    "d8b026e2",
+    "d6dc469f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "0f7a7847",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 9,
+   "bytes": [
+    96,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ba216357",
+    "d8b026e2",
+    "d6dc469f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "0f7a7847",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 10,
+   "bytes": [
+    35,
+    0,
+    2,
+    2,
+    57,
+    126,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "783a7e1c",
+    "d8b026e2",
+    "d6dc469f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "783a7e1c",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 11,
+   "bytes": [
+    101,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "783a7e1c",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 12,
+   "bytes": [
+    102,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "108ce1e0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "783a7e1c",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 13,
+   "bytes": [
+    34,
+    3,
+    57,
+    126,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "09f2e9ac",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 14,
+   "bytes": [
+    98,
+    3,
+    0,
+    126,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "2b301c5e",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 15,
+   "bytes": [
+    102,
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "2b301c5e",
+    "2b301c5e",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 16,
+   "bytes": [
+    101,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "2b301c5e",
+    "e34fbde2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 17,
+   "bytes": [
+    96,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "108ce1e0",
+    "d8b026e2",
+    "d6dc469f",
+    "b129b85d",
+    "e34fbde2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 4,
+   "rec": 18,
+   "bytes": [
+    102,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "b129b85d",
+    "d8b026e2",
+    "d6dc469f",
+    "b129b85d",
+    "e34fbde2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "09f2e9ac",
+   "seed": 23
+  },
+  {
+   "script": 5,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    6,
+    65,
+    30,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "6cc80d2b",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 5,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    7,
+    70,
+    151,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "d80ab6ae",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 6,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    5,
+    0,
+    21,
+    0,
+    78,
+    4,
+    0
+   ],
+   "layers": [
+    "8719dfdb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 6,
+   "rec": 1,
+   "bytes": [
+    102,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "8719dfdb",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 6,
+   "rec": 2,
+   "bytes": [
+    16,
+    0,
+    6,
+    38,
+    137,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "f9ba2a06",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 7,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    3,
+    24,
+    11,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "5c69abe8",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 7,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    4,
+    23,
+    151,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "6862ba7a",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 8,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    1,
+    44,
+    151,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "4b906e6a",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 8,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    2,
+    7,
+    26,
+    0,
+    80,
+    4,
+    0
+   ],
+   "layers": [
+    "036d14a6",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 0,
+   "bytes": [
+    16,
+    2,
+    2,
+    9,
+    94,
+    7,
+    74,
+    1,
+    1
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "198e8882",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 1,
+   "bytes": [
+    16,
+    2,
+    3,
+    44,
+    99,
+    1,
+    73,
+    4,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "179739f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 2,
+   "bytes": [
+    16,
+    2,
+    4,
+    85,
+    99,
+    2,
+    64,
+    4,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "858794a5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 3,
+   "bytes": [
+    16,
+    2,
+    5,
+    114,
+    99,
+    3,
+    64,
+    7,
+    1
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "80b081cf",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 4,
+   "bytes": [
+    16,
+    2,
+    6,
+    151,
+    99,
+    7,
+    64,
+    7,
+    1
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "e39b2674",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 5,
+   "bytes": [
+    16,
+    2,
+    7,
+    179,
+    99,
+    4,
+    64,
+    4,
+    1
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "e350c77f",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 6,
+   "bytes": [
+    16,
+    2,
+    8,
+    209,
+    101,
+    0,
+    64,
+    4,
+    1
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 7,
+   "bytes": [
+    102,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "10c0be99",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 8,
+   "bytes": [
+    133,
+    3,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "caf12fd9",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "caf12fd9",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 9,
+   "bytes": [
+    133,
+    3,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "30faec85",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "30faec85",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 10,
+   "bytes": [
+    97,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "223afdf9",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "30faec85",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 11,
+   "bytes": [
+    96,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "10c0be99",
+    "a9664a25",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "30faec85",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 12,
+   "bytes": [
+    102,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "10c0be99",
+    "10c0be99",
+    "a9664a25",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "30faec85",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 13,
+   "bytes": [
+    131,
+    1,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "7e41bcea",
+    "10c0be99",
+    "a9664a25",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7e41bcea",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 14,
+   "bytes": [
+    96,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "377810a8",
+    "10c0be99",
+    "a9664a25",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7e41bcea",
+   "seed": 23
+  },
+  {
+   "script": 9,
+   "rec": 15,
+   "bytes": [
+    4,
+    4,
+    56,
+    58,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "377810a8",
+    "10c0be99",
+    "a9664a25",
+    "b3626590",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "7e41bcea",
+   "seed": 11
+  },
+  {
+   "script": 9,
+   "rec": 16,
+   "bytes": [
+    35,
+    1,
+    4,
+    4,
+    10,
+    9,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "9d9f92ca",
+    "10c0be99",
+    "a9664a25",
+    "b3626590",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "9d9f92ca",
+   "seed": 11
+  },
+  {
+   "script": 9,
+   "rec": 17,
+   "bytes": [
+    34,
+    1,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "f5ec9dc5",
+    "ea5d42ca",
+    "10c0be99",
+    "a9664a25",
+    "b3626590",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ea5d42ca",
+   "seed": 11
+  },
+  {
+   "script": 9,
+   "rec": 18,
+   "bytes": [
+    102,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ea5d42ca",
+    "ea5d42ca",
+    "10c0be99",
+    "a9664a25",
+    "b3626590",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ea5d42ca",
+   "seed": 11
+  },
+  {
+   "script": 10,
+   "rec": 0,
+   "bytes": [
+    4,
+    0,
+    34,
+    101,
+    23,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "e67822a6",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 10,
+   "rec": 1,
+   "bytes": [
+    70,
+    0,
+    1,
+    0,
+    0,
+    156,
+    90,
+    61,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 23
+  },
+  {
+   "script": 10,
+   "rec": 2,
+   "bytes": [
+    1,
+    2,
+    4,
+    0,
+    31,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "39f45b70",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 10,
+   "rec": 3,
+   "bytes": [
+    75,
+    0,
+    2,
+    8,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "0cbd65db",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 31
+  },
+  {
+   "script": 10,
+   "rec": 4,
+   "bytes": [
+    129,
+    0,
+    0,
+    2,
+    29,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "f5ec9dc5",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 31
+  },
+  {
+   "script": 10,
+   "rec": 5,
+   "bytes": [
+    1,
+    1,
+    4,
+    0,
+    41,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "12bdf3e2",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 41
+  },
+  {
+   "script": 10,
+   "rec": 6,
+   "bytes": [
+    75,
+    0,
+    2,
+    6,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 41
+  },
+  {
+   "script": 10,
+   "rec": 7,
+   "bytes": [
+    4,
+    4,
+    54,
+    101,
+    43,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "dc0f3ef0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "12bdf3e2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 8,
+   "bytes": [
+    129,
+    4,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "99030be3",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "99030be3",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 9,
+   "bytes": [
+    129,
+    4,
+    4,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "35c75195",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 10,
+   "bytes": [
+    75,
+    0,
+    1,
+    0,
+    59,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "f5ec9dc5",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 11,
+   "bytes": [
+    102,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "d64a8ef4",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 12,
+   "bytes": [
+    101,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "4cde47f0",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 13,
+   "bytes": [
+    96,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "e3fb24d3",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 14,
+   "bytes": [
+    98,
+    3,
+    0,
+    157,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "a12f3672",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "2f27f7c2",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 15,
+   "bytes": [
+    35,
+    3,
+    1,
+    1,
+    27,
+    89,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "ebecf674",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ebecf674",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 16,
+   "bytes": [
+    96,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "d64a8ef4",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ebecf674",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 17,
+   "bytes": [
+    34,
+    0,
+    27,
+    89,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "ff27889c",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 18,
+   "bytes": [
+    69,
+    0,
+    167,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "01dd95ff",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 19,
+   "bytes": [
+    66,
+    3,
+    1,
+    26,
+    43,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 20,
+   "bytes": [
+    102,
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "bea8bf5d",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 21,
+   "bytes": [
+    100,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "898c06c3",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 22,
+   "bytes": [
+    96,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "87004a58",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 23,
+   "bytes": [
+    100,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b7ece715",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 24,
+   "bytes": [
+    96,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "c5c299f0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 25,
+   "bytes": [
+    96,
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "131ec545",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "ff27889c",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 26,
+   "bytes": [
+    35,
+    5,
+    1,
+    1,
+    27,
+    39,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "1cf6b6e1",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 27,
+   "bytes": [
+    102,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "b9fbabc0",
+    "6dfc8db8",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 28,
+   "bytes": [
+    10,
+    1,
+    255,
+    166,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "b9fbabc0",
+    "ddc817fa",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 10,
+   "rec": 29,
+   "bytes": [
+    100,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "layers": [
+    "55e99d7f",
+    "ddc817fa",
+    "a13d71f2",
+    "bea8bf5d",
+    "2f27f7c2",
+    "b9fbabc0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "b9fbabc0",
+   "seed": 43
+  },
+  {
+   "script": 11,
+   "rec": 0,
+   "bytes": [
+    8,
+    0,
+    127,
+    128,
+    86,
+    86,
+    21,
+    0,
+    0
+   ],
+   "layers": [
+    "306fca25",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 12,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    0,
+    0,
+    0,
+    5,
+    113,
+    4,
+    0
+   ],
+   "layers": [
+    "1ea93686",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 12,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    1,
+    11,
+    121,
+    5,
+    113,
+    4,
+    0
+   ],
+   "layers": [
+    "3bd3821d",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 13,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    0,
+    0,
+    0,
+    5,
+    113,
+    4,
+    0
+   ],
+   "layers": [
+    "1ea93686",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 13,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    1,
+    0,
+    117,
+    5,
+    113,
+    4,
+    0
+   ],
+   "layers": [
+    "3bc7e9b0",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 14,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    0,
+    32,
+    6,
+    5,
+    113,
+    4,
+    0
+   ],
+   "layers": [
+    "2c51ace5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 14,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    1,
+    24,
+    118,
+    5,
+    117,
+    4,
+    0
+   ],
+   "layers": [
+    "af57aa19",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 15,
+   "rec": 0,
+   "bytes": [
+    16,
+    0,
+    0,
+    0,
+    5,
+    5,
+    103,
+    4,
+    0
+   ],
+   "layers": [
+    "5fadb672",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  },
+  {
+   "script": 15,
+   "rec": 1,
+   "bytes": [
+    16,
+    0,
+    1,
+    6,
+    118,
+    5,
+    108,
+    4,
+    0
+   ],
+   "layers": [
+    "0c06835e",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5",
+    "f5ec9dc5"
+   ],
+   "scratch": "f5ec9dc5",
+   "seed": 43
+  }
+ ]
+}
